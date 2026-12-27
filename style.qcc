@@ -1,0 +1,6 @@
+    QPushButton {
+        background-color: #094678;
+        color: white;
+        border: none;
+        border-radius: 5px;
+    }
