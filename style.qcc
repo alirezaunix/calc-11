@@ -4,3 +4,12 @@
         border: none;
         border-radius: 5px;
     }
+    QPushButton::hover {
+        background-color: #0d6cbb;
+    }
+    QPushButton#btn_e {
+        background-color: #e85e0e;
+    }
+        QPushButton#btn_ac {
+        background-color: #c7d719;
+    }

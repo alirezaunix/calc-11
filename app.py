@@ -6,7 +6,10 @@ class MainWindow(QtWidgets.QMainWindow):
         super().__init__(*args, **kwargs)
         self.out=""
         uic.loadUi(r"/Users/alireza/Desktop/calc/app.ui", self)
-        #self.btn_exit.clicked.connect(self.close)
+        file1=open(r"/Users/alireza/Desktop/calc/style.qcc")
+        styleText=file1.read()
+        self.setStyleSheet(styleText)
+        file1.close()
         self.btn_0.clicked.connect(lambda : self.f1("0"))
         self.btn_1.clicked.connect(lambda : self.f1("1"))
         self.btn_2.clicked.connect(lambda : self.f1("2"))
